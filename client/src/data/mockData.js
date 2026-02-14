@@ -1,0 +1,318 @@
+﻿// src/data/mockData.js
+import riasecCover from "../assets/tests/riasec-hero.svg";
+import mbtiCover from "../assets/tests/mbti-hero.svg";
+import mappCover from "../assets/tests/mapp-hero.svg";
+import gardnerCover from "../assets/tests/gardner-hero.svg";
+
+export const majorGroups = [
+  {
+    code: "CS_AI",
+    name: "Khoa học máy tính & AI",
+    shortDesc: "Thiết kế giải pháp số, phân tích dữ liệu và mô hình trí tuệ nhân tạo.",
+  },
+  {
+    code: "DATA_SCI",
+    name: "Khoa học dữ liệu",
+    shortDesc: "Phân tích dữ liệu lớn, xây dựng mô hình dự báo và dashboard thông minh.",
+  },
+  {
+    code: "CYBER",
+    name: "An ninh mạng",
+    shortDesc: "Bảo vệ hệ thống, phát hiện tấn công và đảm bảo an toàn thông tin.",
+  },
+  {
+    code: "MECH_ELEC",
+    name: "Cơ khí - Điện",
+    shortDesc: "Thiết kế, vận hành máy móc, robot và hệ thống điện tử.",
+  },
+  {
+    code: "MED",
+    name: "Y khoa",
+    shortDesc: "Chăm sóc sức khỏe, nghiên cứu y sinh và điều trị lâm sàng.",
+  },
+  {
+    code: "PHARMA",
+    name: "Dược học",
+    shortDesc: "Nghiên cứu, bào chế và kiểm nghiệm dược phẩm chất lượng cao.",
+  },
+  {
+    code: "MARKETING",
+    name: "Truyền thông & Marketing",
+    shortDesc: "Xây dựng thương hiệu, nội dung sáng tạo và chiến lược đa kênh.",
+  },
+  {
+    code: "MEDIA",
+    name: "Sản xuất nội dung",
+    shortDesc: "Báo chí, phim ảnh, thiết kế đa phương tiện và sáng tạo số.",
+  },
+  {
+    code: "PSYCH_SOC",
+    name: "Tâm lý & Công tác xã hội",
+    shortDesc: "Tư vấn tâm lý, hỗ trợ cộng đồng và nghiên cứu hành vi.",
+  },
+  {
+    code: "BUSINESS",
+    name: "Kinh doanh",
+    shortDesc: "Quản trị doanh nghiệp, chiến lược phát triển và khởi nghiệp.",
+  },
+  {
+    code: "FINANCE",
+    name: "Tài chính - Ngân hàng",
+    shortDesc: "Quản lý dòng tiền, đầu tư và phân tích rủi ro tài chính.",
+  },
+  {
+    code: "LAW",
+    name: "Luật & Hành chính",
+    shortDesc: "Pháp lý doanh nghiệp, chính sách công và quản trị nhà nước.",
+  },
+];
+
+export const universities = [
+  {
+    id: "uni-01",
+    name: "ĐH Bách Khoa Hà Nội",
+    city: "HN",
+    minScore: 27,
+    tuitionPerYear: 45,
+    majors: ["CS_AI", "MECH_ELEC", "CYBER"],
+    url: "https://www.hust.edu.vn",
+  },
+  {
+    id: "uni-02",
+    name: "ĐH Kinh Tế Quốc Dân",
+    city: "HN",
+    minScore: 26,
+    tuitionPerYear: 42,
+    majors: ["BUSINESS", "FINANCE", "MARKETING"],
+    url: "https://www.neu.edu.vn",
+  },
+  {
+    id: "uni-03",
+    name: "ĐH FPT Hà Nội",
+    city: "HN",
+    minScore: 24,
+    tuitionPerYear: 55,
+    majors: ["CS_AI", "DATA_SCI", "MARKETING"],
+    url: "https://hanoi.fpt.edu.vn",
+  },
+  {
+    id: "uni-04",
+    name: "ĐH Y Hà Nội",
+    city: "HN",
+    minScore: 28,
+    tuitionPerYear: 50,
+    majors: ["MED", "PHARMA"],
+    url: "https://hmu.edu.vn",
+  },
+  {
+    id: "uni-05",
+    name: "ĐH RMIT Hà Nội",
+    city: "HN",
+    minScore: 22,
+    tuitionPerYear: 60,
+    majors: ["BUSINESS", "MEDIA", "MARKETING"],
+    url: "https://www.rmit.edu.vn",
+  },
+  {
+    id: "uni-06",
+    name: "ĐH Công Nghiệp TP.HCM", // Sửa tên trường cho đúng
+    city: "HCM",
+    minScore: 23,
+    tuitionPerYear: 30,
+    majors: ["CS_AI", "MECH_ELEC", "CYBER"],
+    url: "https://iuh.edu.vn",
+  },
+  {
+    id: "uni-07",
+    name: "ĐH Kinh Tế TP.HCM",
+    city: "HCM",
+    minScore: 25,
+    tuitionPerYear: 35,
+    majors: ["BUSINESS", "FINANCE", "MARKETING"],
+    url: "https://www.ueh.edu.vn",
+  },
+  {
+    id: "uni-08",
+    name: "ĐH Khoa Học Tự Nhiên TP.HCM",
+    city: "HCM",
+    minScore: 25,
+    tuitionPerYear: 28,
+    majors: ["DATA_SCI", "CS_AI"], // KHTN không có ngành Y khoa
+    url: "https://www.hcmus.edu.vn",
+  },
+  {
+    id: "uni-09",
+    name: "ĐH Duy Tân",
+    city: "DN",
+    minScore: 20,
+    tuitionPerYear: 18,
+    majors: ["CS_AI", "MECH_ELEC", "BUSINESS"],
+    url: "https://duytan.edu.vn",
+  },
+  {
+    id: "uni-10",
+    name: "ĐH Kinh Tế - Luật (VNU-HCM)",
+    city: "HCM",
+    minScore: 26,
+    tuitionPerYear: 33,
+    majors: ["BUSINESS", "LAW", "FINANCE"],
+    url: "https://www.uel.edu.vn",
+  },
+  {
+    id: "uni-11",
+    name: "Học viện Ngoại Giao",
+    city: "HN",
+    minScore: 25,
+    tuitionPerYear: 32,
+    majors: ["BUSINESS", "LAW", "MARKETING"], // Xem lại ngành học
+    url: "https://www.dav.edu.vn",
+  },
+  {
+    id: "uni-12",
+    name: "ĐH Công Nghệ Thông Tin (VNU-HCM)",
+    city: "HCM",
+    minScore: 26,
+    tuitionPerYear: 32,
+    majors: ["CS_AI", "CYBER", "DATA_SCI"],
+    url: "https://www.uit.edu.vn",
+  },
+];
+
+export const demoUsers = [
+  {
+    id: "user-stu-1",
+    role: "student",
+    fullName: "Nguyễn Minh Anh",
+    email: "student@edupath.vn",
+    password: "123456",
+    avatar: "https://api.dicebear.com/9.x/thumbs/svg?seed=Minh%20Anh",
+    linkedParentCode: "EDUP01",
+    linkedParentId: "user-parent-1",
+    linkedStudentId: null,
+  },
+  {
+    id: "user-parent-1",
+    role: "parent",
+    fullName: "Trần Thu Hà",
+    email: "parent@edupath.vn",
+    password: "123456",
+    avatar: "https://api.dicebear.com/9.x/thumbs/svg?seed=Thu%20Ha",
+    linkedParentCode: "",
+    linkedParentId: null,
+    linkedStudentId: "user-stu-1",
+  },
+  {
+    id: "user-stu-2",
+    role: "student",
+    fullName: "Lê Gia Bảo",
+    email: "student2@edupath.vn",
+    password: "123456",
+    avatar: "https://api.dicebear.com/9.x/thumbs/svg?seed=Gia%20Bao",
+    linkedParentCode: "EDUP02",
+    linkedParentId: null,
+    linkedStudentId: null,
+  },
+  {
+    id: "user-advisor-1",
+    role: "advisor",
+    fullName: "Cố vấn Demo",
+    email: "advisor@edupath.vn",
+    password: "123456",
+    avatar: "https://api.dicebear.com/9.x/thumbs/svg?seed=Advisor",
+    linkedParentCode: "",
+    linkedParentId: null,
+    linkedStudentId: null,
+  },
+];
+
+export const demoStudentProfiles = [
+  {
+    // <<< --- ĐÃ SỬA HỒ SƠ NÀY --- >>>
+    ownerId: "user-stu-1",
+    gradeLevel: "12",
+    stream: "A00",
+    avgScore: 26,
+    interests: ["Robot", "Dữ liệu"],
+    testResultId: "test-1", // Giữ nguyên, user này đã làm test
+    
+    // Đã "reset" 3 dòng này để ép người dùng mở khóa
+    roadmapUnlocked: false, 
+    roadmapUnlockedAt: null, 
+    roadmap: [], 
+    // <<< --- KẾT THÚC SỬA --- >>>
+    
+    savedUniversities: ["uni-01", "uni-03"],
+  },
+  {
+    ownerId: "user-stu-2",
+    gradeLevel: "11",
+    stream: "D01",
+    avgScore: 24,
+    interests: ["Marketing", "Ngôn ngữ"],
+    testResultId: "test-2",
+    roadmapUnlocked: false,
+    roadmapUnlockedAt: null,
+    roadmap: [],
+    savedUniversities: ["uni-05"],
+  },
+  // *** HỒ SƠ CHO MOCK STUDENT ***
+  {
+    ownerId: "mockStudent", // ID khớp với user mock trong logIn
+    gradeLevel: "11",       // Giá trị mặc định
+    stream: "A01",          // Giá trị mặc định
+    avgScore: 25,           // Giá trị mặc định
+    interests: ["Lập trình", "Game"], // Giá trị mặc định
+    testResultId: null,     // Chưa có test
+    roadmapUnlocked: false, // Chưa mở khóa roadmap
+    roadmapUnlockedAt: null,
+    roadmap: [],
+    savedUniversities: [],  // Chưa lưu trường nào
+  },
+  // *** KẾT THÚC PHẦN THÊM ***
+];
+
+export const demoTestResults = [
+  {
+    id: "test-1",
+    ownerId: "user-stu-1",
+    traitSummary: "I-R",
+    summary: "Bạn nổi bật ở cặp Investigative - Realistic, hợp với dự án kỹ thuật và dữ liệu.",
+    insights: [
+      "Tiếp tục tham gia các cuộc thi STEM cấp trường và thành phố.",
+      "Mở rộng kỹ năng lập trình Python và trực quan hóa dữ liệu.",
+    ],
+    scoresJson: JSON.stringify({ R: 7, I: 8, A: 3, S: 2, E: 1, C: 1 }),
+    scoreLabelsJson: JSON.stringify({ R: "Realistic", I: "Investigative", A: "Artistic", S: "Social", E: "Enterprising", C: "Conventional" }),
+    topMajorGroupCodes: ["CS_AI", "DATA_SCI", "MECH_ELEC"],
+    testType: "riasec",
+    testLabel: "Holland RIASEC",
+    createdAt: "2024-09-20T09:00:00.000Z",
+  },
+  {
+    id: "test-2",
+    ownerId: "user-stu-2",
+    traitSummary: "ENFP",
+    summary: "Bạn lan tỏa năng lượng cho nhóm, hợp môi trường sáng tạo và giao tiếp.",
+    insights: [
+      "Xây dựng portfolio nội dung số và luyện kỹ năng thuyết trình.",
+      "Kết hợp kết quả MBTI với RIASEC để mở rộng lựa chọn ngành.",
+    ],
+    scoresJson: JSON.stringify({ E: 5, I: 3, N: 6, S: 2, F: 5, T: 3, P: 4, J: 2 }),
+    scoreLabelsJson: JSON.stringify({ I: "Introversion", E: "Extraversion", N: "Intuition", S: "Sensing", T: "Thinking", F: "Feeling", J: "Judging", P: "Perceiving" }),
+    topMajorGroupCodes: ["MARKETING", "MEDIA", "PSYCH_SOC"],
+    testType: "mbti",
+    testLabel: "MBTI Career",
+    createdAt: "2024-09-22T13:30:00.000Z",
+  },
+];
+
+export const demoRecommendations = [
+  {
+    ownerId: "user-stu-1",
+    explanation: "Giữ GPA >= 8.2 và tham gia 2 cuộc thi Toán/Lý để tăng cơ hội vào nhóm CS_AI.",
+  },
+  {
+    ownerId: "user-stu-2",
+    explanation: "Bổ sung khóa học marketing số ngắn hạn và đạt mục tiêu IELTS 7.0.",
+  },
+];

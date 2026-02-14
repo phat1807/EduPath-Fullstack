@@ -1,0 +1,9 @@
+# Bỏ qua thư viện nặng
+node_modules/
+dist/
+build/
+
+# Bỏ qua file môi trường (chứa mật khẩu)
+.env
+.env.local
+.DS_Store

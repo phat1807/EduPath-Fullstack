@@ -1,0 +1,14 @@
+# Chặn thư viện nặng (Không cần up lên)
+node_modules/
+**/node_modules/
+
+# Chặn file Build (Nơi chứa Key bị lộ trong file JS)
+dist/
+**/dist/
+build/
+**/build/
+
+# Chặn file Môi trường (Nơi chứa Key gốc)
+.env
+**/.env
+*.env.local
